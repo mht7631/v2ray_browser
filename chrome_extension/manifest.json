@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "V2Ray Browser Switcher",
+  "version": "2.3.0",
+  "description": "مدیریت پروفایل‌های V2Ray برای مرورگر با Xray و Native Messaging؛ بدون Python",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsWFajB6napAdjpY7n1lbYmAvrCUlx/x2SGlP2ml+OffFbi6TXKPSiJ2YG8xsb0uNREhZH//rWPk9iKtBJilllt2MaD0dvDgjPm/YeF4Wn/78I14/OhDpF3+nQh7zw1nBJXRApEKG8OydPOkaPOd5MjX7dWJxCKxYlSusihx6CejDTm1ReHmESAsXO0G7D1FbXOHpkVJRxkyZup8paLX94YMEMVV5SvNYwuASOs75giTIH8ofc+rcADCvDg8HkQY6L0SSPw94gSDdzbAxbLoo4T0LGiS1aT++CG3xPSr4EdoKEqByvFybw9KOLti7JHB4WWr0iDlLKz+MgbsYhxdmPwIDAQAB",
+  "permissions": [
+    "proxy",
+    "storage",
+    "alarms",
+    "nativeMessaging",
+    "clipboardRead"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "V2Ray Browser Switcher",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

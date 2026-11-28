@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>V2Ray Browser Switcher</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="status-dot" id="bridgeDot" title="وضعیت اتصال"></div>
+      <div class="brand-text">
+        <h1>V2Ray مرورگر</h1>
+        <p id="statusSubtitle">خاموش</p>
+      </div>
+    </div>
+    <button id="togglePowerBtn" class="power-btn off" type="button">
+      <span id="powerText">خاموش</span>
+    </button>
+  </header>
+
+  <section id="alertBox" class="alert-box hidden"></section>
+  <section id="securityNotice" class="security-notice hidden" role="status"></section>
+
+  <div class="toolbar-row">
+    <div class="section-title">
+      <span>لوکیشن‌ها</span>
+      <span id="profileCount" class="count-badge">0</span>
+    </div>
+    <div class="toolbar-actions">
+      <button id="pingAllBtn" class="mini-btn" type="button" title="تست پینگ همه">⚡ پینگ</button>
+      <button id="clearAllBtn" class="mini-btn danger" type="button" title="حذف تمام کانفیگ‌ها">حذف همه</button>
+      <button id="pasteClipboardBtn" class="mini-btn" type="button" title="افزودن مستقیم از کلیپ‌بورد">📋 کلیپ‌بورد</button>
+      <button id="toggleAddBarBtn" class="mini-btn primary" type="button" title="افزودن لینک دستی">+ لینک</button>
+    </div>
+  </div>
+
+  <section id="addSection" class="add-section hidden">
+    <input
+      type="text"
+      id="uriInput"
+      placeholder="vless:// , vmess:// , trojan:// , ss://"
+      dir="ltr"
+    />
+    <button id="addUriBtn" class="primary-btn" type="button">ثبت</button>
+  </section>
+
+  <div id="profilesList" class="profiles-list"></div>
+
+  <footer class="settings-footer">
+    <div class="footer-top">
+      <label class="checkbox-label">
+        <input type="checkbox" id="bypassIrCheck" checked />
+        <span>عبور مستقیم سایت‌های <code>.ir</code></span>
+      </label>
+      <button id="toggleSettingsBtn" class="gear-btn" type="button" title="تنظیم مسیر xray.exe">⚙️</button>
+    </div>
+    <div id="settingsBox" class="xray-path-row hidden">
+      <small>برای اجرای مستقل، فایل‌های Xray باید کنار v2ray-native-host.exe باشند. نصب Python یا اجرای BAT لازم نیست.</small>
+    </div>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

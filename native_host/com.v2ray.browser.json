@@ -1,0 +1,9 @@
+{
+    "name":  "com.v2ray.browser",
+    "description":  "V2Ray Browser Switcher Native Messaging Host",
+    "path":  "C:\\Users\\Win_11\\Desktop\\Down\\Extentions\\v2ray_browser\\native_host\\v2ray-native-host.exe",
+    "type":  "stdio",
+    "allowed_origins":  [
+                            "chrome-extension://inmhpnomcchegobfjilebaphlnjfochh/"
+                        ]
+}
